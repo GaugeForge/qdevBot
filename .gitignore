@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.npm
+
+# Build output (compiled TypeScript)
+dist/
+build/
+*.js
+*.js.map
+*.d.ts
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Local caches
+.cache/
+.tmp/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+.env.*
+
+# Generated workspace search index
+workspace/memory/index.sqlite
+
+# Runtime measurement output dir (agent / MeasureIt writes .db + notebooks here when run from the repo root)
+measurements/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local scratch and archives
+*.zip
